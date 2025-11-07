@@ -1,0 +1,42 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ToyRobotSimulator", "ToyRobotSimulator\ToyRobotSimulator.csproj", "{D05C9262-64DA-4D80-BA8C-DF4AD641CD00}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ToyRobotSimulatorLogic", "ToyRobotSimulatorLogic\ToyRobotSimulatorLogic.csproj", "{708517F9-263D-41D6-9012-EF95C192920D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ToyRobotSimulator.Tests", "ToyRobotSimulator.Tests\ToyRobotSimulator.Tests.csproj", "{9A6C853B-C402-06DE-FD16-36FCB4E65EA7}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		README.md = README.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D05C9262-64DA-4D80-BA8C-DF4AD641CD00}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D05C9262-64DA-4D80-BA8C-DF4AD641CD00}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D05C9262-64DA-4D80-BA8C-DF4AD641CD00}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D05C9262-64DA-4D80-BA8C-DF4AD641CD00}.Release|Any CPU.Build.0 = Release|Any CPU
+		{708517F9-263D-41D6-9012-EF95C192920D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{708517F9-263D-41D6-9012-EF95C192920D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{708517F9-263D-41D6-9012-EF95C192920D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{708517F9-263D-41D6-9012-EF95C192920D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9A6C853B-C402-06DE-FD16-36FCB4E65EA7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9A6C853B-C402-06DE-FD16-36FCB4E65EA7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9A6C853B-C402-06DE-FD16-36FCB4E65EA7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9A6C853B-C402-06DE-FD16-36FCB4E65EA7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AB1A1FF5-D08B-444C-A5E6-CF74FE549FB4}
+	EndGlobalSection
+EndGlobal
